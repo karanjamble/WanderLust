@@ -1,20 +1,32 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WanderLust</title>
-</head>
+<% layout("/layouts/boilerplate") %>
 <body>
-    <h3>Create New Listing</h3>
-    <form action="/listings" method="POST">
-    <input type="text" name="listing[title]" placeholder="Title"> <br><br>
-    <textarea name="listing[description]" placeholder="Decscription" rows="6" cols="17" ></textarea><br><br>
-    <input type="text" name="listing[image[url]]" placeholder="Image-URL/Link"><br><br>
-    <input type="number" name="listing[price]" placeholder="Price"><br><br>
-    <input type="text" name="listing[location]" placeholder="Location"><br><br>
-    <input type="text" name="listing[country]" placeholder="Country"><br><br>
-    <button>Add</button>
+    <h3 class="new-listing">Create New Listing</h3>
+    <form class="new-listing-form" action="/listings" method="POST"></form>
+    <div class="mb-3">
+        <label for="title" class="form-label">Title</label>
+        <input type="text" class="form-control" name="listing[title]" placeholder="Title">
+    </div>
+    <div class="mb-3">
+        <label for="description" class="form-label">Decscription</label>
+        <textarea name="listing[description]" placeholder="Decscription" rows="6" cols="17" class="form-control" ></textarea>
+    </div>
+    <div class="mb-3">
+        <label for="image" class="form-label">Image</label>
+        <input type="text" name="listing[image[url]]" class="form-control" placeholder="Image-URL/Link">
+    </div>
+    <div class="mb-3">
+        <label for="price" class="form-label">Price</label>
+        <input type="number" name="listing[price]" class="form-control" placeholder="Price">
+    </div>
+    <div class="mb-3">
+        <label for="location" class="form-label">Location</label>
+        <input type="text" name="listing[location]" class="form-control" placeholder="Location">
+    </div>
+    <div class="mb-3">
+        <label for="country" class="form-label">Country</label>
+        <input type="text" name="listing[country]" class="form-control" placeholder="Country">        
+    </div>
+        <button>Add</button>
+    
 </form>
 </body>
-</html>

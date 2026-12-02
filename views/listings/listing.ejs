@@ -1,19 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WanderLust</title>
-</head>
-<body>
-    <h3>WanderLust</h3>
-    <form action="/listings/new" method="GET">
-        <button>Create New</button>
-    </form>
-    <ul>   
+<%layout("/layouts/boilerplate")%>
+    <!-- <h3>WanderLust</h3> -->
+<div class="row">
 <%for(let listing of allListings){%>
-    <a href="/listings/<%=listing._id%>"><li><%=listing.title%></li></a>   
-<%}%>
-    </ul>
-</body>
-</html>
+<section class="card " style="max-width:15rem;">
+  <a href="/listings/<%=listing._id%>"><img  src="<%= listing.image.url %>" class="card-img-top"></a>
+  <div class="card-body">
+    <b><p class="card-title"><a href="/listings/<%=listing._id%>"><%=listing.title%></a></p></b>
+    <p class="card-text">&#8377;<%= listing.price.toLocaleString("en-IN") %>/Night</p>
+  </div>
+  </section>
+  <%}%>
+
+</div>
