@@ -1,10 +1,13 @@
 <% layout("/layouts/boilerplate") %>
 <body>
+    
     <h3 class="new-listing">Create New Listing</h3>
-    <form class="new-listing-form" action="/listings" method="POST"></form>
+    <form class="new-listing-form" action="/listings" method="POST"></form>    
+    <div class="row">
+        <div class="col-8 offset-2" >
     <div class="mb-3">
         <label for="title" class="form-label">Title</label>
-        <input type="text" class="form-control" name="listing[title]" placeholder="Title">
+        <input type="text" class="form-control" name="listing[title]" placeholder="Add a catchy title">
     </div>
     <div class="mb-3">
         <label for="description" class="form-label">Decscription</label>
@@ -12,21 +15,26 @@
     </div>
     <div class="mb-3">
         <label for="image" class="form-label">Image</label>
-        <input type="text" name="listing[image[url]]" class="form-control" placeholder="Image-URL/Link">
+        <input type="text" name="listing[image[url]]" class="form-control" placeholder="Image-URL / Link">
     </div>
-    <div class="mb-3">
+    <div class="row">
+    <div class="mb-3 col-4">
         <label for="price" class="form-label">Price</label>
-        <input type="number" name="listing[price]" class="form-control" placeholder="Price">
+        <input type="number" name="listing[price]" class="form-control" placeholder="1499">
     </div>
-    <div class="mb-3">
+    <div class="mb-3 col-8">
         <label for="location" class="form-label">Location</label>
-        <input type="text" name="listing[location]" class="form-control" placeholder="Location">
+        <input type="text" name="listing[location]" class="form-control" placeholder="Mumbai, Kerala, Gujrat">
     </div>
-    <div class="mb-3">
+    </div>
+    <div class="mb-3 ">
         <label for="country" class="form-label">Country</label>
-        <input type="text" name="listing[country]" class="form-control" placeholder="Country">        
+        <input type="text" name="listing[country]" class="form-control" placeholder="India">        
     </div>
-        <button>Add</button>
+    <br>
+        <button class="btn btn-dark btn-add">Add</button>
+        </div>
+    </div>
+    </form>
     
-</form>
 </body>

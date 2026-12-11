@@ -5,6 +5,13 @@
 
 body{
     background-color: white;
+    display:flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+.container{
+    flex: 1;
 }
 .nav{
     background-color: white;
@@ -17,13 +24,13 @@ body{
         
 }
 
-.fa-house-flood-water{
-    font-size: 1.8rem;
-    color: rgb(211, 0, 0);
+.fa-airbnb{
+    font-size: 1.8rem !important;
+    color: #fe424d;
 }
 
 .nav-link{
-    color: rgb(114, 114, 114);
+    color: rgb(54, 54, 54);
 }
 
 
@@ -99,9 +106,23 @@ a,p,li{
     background-color: white;
     opacity: 0.85;
 }
+
+/* new listing page */
 .form-control{
     background-color: white;
+    color: #656565;
 }
 .new-listing, .form-label{
     color: black;
+}
+.btn-add{
+    background-color: #fe424d;
+}
+/* Edit Page */
+.edit-btn{
+    background-color: #fe424d;
+}
+/* show page  */
+.show-img{
+    height: 22rem;
 }
