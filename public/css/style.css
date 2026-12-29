@@ -126,3 +126,11 @@ a,p,li{
 .show-img{
     height: 22rem;
 }
+
+/* Error page */
+.err-heading{
+    color: rgb(255, 0, 0);
+}
+.alert{
+    background-color: rgb(255, 224, 224);
+}

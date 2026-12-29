@@ -11,11 +11,12 @@ const listingSchema= new Schema({
         type:String
     },
     image:{
-        url:{
-        type:String,
-        default:"https://media.istockphoto.com/id/625006196/photo/sunrise-on-a-tropical-island-palm-trees-on-sandy-beach.jpg?s=1024x1024&w=is&k=20&c=uhHI9Z72bp3XR1PJxlAQ1_Oi_y97eVDHwVN4uagb_bw=",
-        set:(v)=>v===""?"https://media.istockphoto.com/id/625006196/photo/sunrise-on-a-tropical-island-palm-trees-on-sandy-beach.jpg?s=1024x1024&w=is&k=20&c=uhHI9Z72bp3XR1PJxlAQ1_Oi_y97eVDHwVN4uagb_bw=":v  
-    },filename:{
+    url:{
+    type:String,
+    default:"https://media.istockphoto.com/id/625006196/photo/sunrise-on-a-tropical-island-palm-trees-on-sandy-beach.jpg?s=1024x1024&w=is&k=20&c=uhHI9Z72bp3XR1PJxlAQ1_Oi_y97eVDHwVN4uagb_bw=",
+    set:(v)=>v===""?"https://media.istockphoto.com/id/625006196/photo/sunrise-on-a-tropical-island-palm-trees-on-sandy-beach.jpg?s=1024x1024&w=is&k=20&c=uhHI9Z72bp3XR1PJxlAQ1_Oi_y97eVDHwVN4uagb_bw=":v  
+    },
+    filename:{
         type:String,
         default:"listingimage"
     }},
